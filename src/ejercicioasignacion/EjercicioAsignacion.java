@@ -26,7 +26,7 @@ public class EjercicioAsignacion {
         b = b++; //post-incremento
         c = --c;//pre-decremento
         d = d--;//post-decremento
-        
+        //hola
         //Operaciones
         suma = a + b;
         resta = a - b;
